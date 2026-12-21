@@ -1,0 +1,17 @@
+Build a Make.Fun bounty entry for slug u-ikancesi-text-from-dad-3289d175,
+title "Text From Dad", $2 free, opened 2026-12-21T04:08:29Z, deadline
+2026-12-22T04:10Z, https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175
+
+Fetch the kit tarball and live requirements; read competition.yaml fully
+(task, gate char limit/format, judge brief in order, harness). If the harness
+is restricted to one we cannot drive, stop prep-only and report. Write
+spec.md, plan.md, and tasks.md before building entry code. Generate at least
+8 candidates in-session, score them against the judge criteria, pick the
+strongest, and revise once. Avoid stock dad-text cliches; aim for specific,
+visual, dad-logic humor with the punch last and an authentic texting voice.
+Build entry/ as a git-initialized, pure-stdlib deterministic main.py that
+writes the output to /output/entry.txt honoring MAKEFUN_OUTPUT_DIR, with a
+README.md carrying exactly 3 make.fun badges, a full MIT LICENSE with SPDX
+line, and this prompt.txt. Verify the run and the char/format gate with
+Python, commit entry/, and report the final text, char count, gate, judge
+criteria, and HEAD sha. Do not create a repo, bundle, or submit.
